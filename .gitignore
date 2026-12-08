@@ -1,0 +1,22 @@
+# Preprocessed CSI caches and raw datasets (prevents pushing multi-GB .npz files)
+outputs/
+*.npz
+data/
+
+# PyTorch saved model checkpoints
+*.pt
+*.pth
+
+# Jupyter Notebook temporary checkpoints
+.ipynb_checkpoints/
+
+# Python bytecode & local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
