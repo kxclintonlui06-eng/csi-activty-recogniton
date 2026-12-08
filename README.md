@@ -55,3 +55,8 @@ Conventional camera- and wearable-based HAR systems introduce privacy concerns a
 ## References
 - Alsaify, B. A. (2020). *A dataset for Wi-Fi-based human activity recognition in line-of-sight and non-line-of-sight indoor environments* [Data set]. Mendeley Data. https://doi.org/10.17632/V38WJMZ6F6.1
 - geninhu. (2022). *CSI dataset*. Kaggle. https://www.kaggle.com/datasets/geninhu/csi-dataset
+
+- ## Contributors
+- **Clinton Lui Kaixuan** ([@kxclintonlui06-eng](https://github.com/kxclintonlui06-eng))
+- **Kua Zi You** ([@jiahao29](https://github.com/jiahao29))
+- **Lee Jia Hao** ([@Nacsilm](https://github.com/teammate3-github-handle))
